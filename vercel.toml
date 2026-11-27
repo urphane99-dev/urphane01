@@ -1,0 +1,10 @@
+# Routage Vercel : toutes les requêtes /api/* sont envoyées à la fonction
+# Python FastAPI (api/index.py -> backend/main.py).
+#
+# ⚠️ Vercel documente officiellement `vercel.json`. Si votre projet ignore ce
+# fichier TOML, créez un `vercel.json` équivalent :
+#   { "rewrites": [ { "source": "/api/(.*)", "destination": "/api/index" } ] }
+
+[[rewrites]]
+source = "/api/(.*)"
+destination = "/api/index"
